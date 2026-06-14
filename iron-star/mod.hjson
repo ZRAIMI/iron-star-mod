@@ -1,0 +1,8 @@
+displayName: "Iron Star"
+name: "iron-star"
+author: "ZRAIMI"
+main: "rpgmod.RPGMod"
+description: "Battle Pass, аукцион, друзья, кланы, скины."
+version: 1.0
+minGameVersion: 158
+java: true
